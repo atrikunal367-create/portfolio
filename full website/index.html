@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+    <title>shimla.com</title>
+ <link rel="icon"  href="data:image/jpeg;base64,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">
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="responsive.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="iu">
+    <div class="q ">
+      <div class="market">
+        <span class="envanto">envanto</span><span class="market">market</span>
+      </div>
+      <button
+        style="
+          background-color: #6f9a37;
+          color: #fff;
+          padding: 10px 20px;
+          border-radius: 6px;
+          font-size: 16px;
+        "
+      >
+        buy now
+      </button>
+    </div>
+   <div id="nothingok"> <div class="navbar">
+      <div class="logo">
+        <span class="vb"><i class="fa-solid fa-arrow-rotate-left"></i></span>
+        KRINKY
+      </div>
+
+      <div class="menu">
+        <div>
+          <ul class="ul">
+  <li><a href="#nothingok" class="active">Home</a></li>
+  <li><a href="#page2">Services</a></li>
+  <li><a href="#ajana">Skills</a></li>
+  <li><a href="#chlna">Portfolio</a></li>
+  <li><a href="contact">Contact</a></li>
+</ul>
+        </div>
+      </div>
+
+      <div class="contact">
+        <button class="bytn">CONTACT NOW</button>
+      </div>
+    </div>
+    <div class="imp">
+      <p class="p1 ">🖐️, My Name Is Kunal</p>
+      <br />
+      <p class="p2">I'm a<br />Developer</p>
+      <p class="p3">Based In Los Angeles Calforina</p>
+      <button class="bttn">lets start</button>
+      <img src="end.png" alt="" />
+    
+    </div>
+    </div>
+    </div>
+    <div class="divv">
+      <ul>
+        <li><i class="fa-brands fa-chrome"></i>Prompt</li>
+        <li><i class="fa-solid fa-book"></i>Learn</li>
+        <li>skin<i class="fa-solid fa-y"></i></li>
+        <li><i class="fa-solid fa-shop"></i>shopy</li>
+        <li>crikon<i class="fa-solid fa-copy"></i></li>
+      </ul>
+    </div>
+    <div class="vc">
+      <img src="ui.jpeg " alt="" />
+      <div class="alt">
+        <h5>
+          I'm a Freelancer Front-end Developer <br />
+          with over 3 years <br />
+          of experience.
+        </h5> <br><br>
+        <p>
+          I'm a Freelancer Front-end Developer with over 3 years of experience. <br>
+          I'm from San Francisco. I code and create web elements for amazing <br>
+          people around the world. I like work with new people. New people new <br>
+          Experiences.
+        </p>
+        <ul class="list">
+          <li><h6>285</h6>
+          <p>project completed</p>
+        </li>
+          <li> <h6> 190+</h6>
+          <p>happy clints</p>
+        </li>
+        </ul>
+        <ul class="bnt">
+          <li><button class="kala">contact me</button></li>
+          <li> <button class="sntra">Portfolio</button></li>
+        </ul>
+      </div>
+    </div>
+<div id="page2">
+<div class="rohru1">
+  <h1 class="rohru2">MY SERVICES</h1>
+
+  <div class="rohru3">
+
+    <div class="rohru4">
+      <img src="web desifn.jpeg" class="rohru70">
+      <div class="rohru6">
+        <h1 class="rohru7">Web Design</h1>
+        <p class="rohru8">
+         Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+
+    <div class="rohru9">
+      <img src="3 lines.jpeg" class="rohru70">
+      <div class="rohru6">
+        <h1 class="rohru7">Development</h1>
+        <p class="rohru8">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+
+    <div class="rohru10">
+      <img src="seo marketing.jpeg" class="rohru70">
+      <div class="rohru6">
+        <h1 class="rohru7">SEO Marketing</h1>
+        <p class="rohru8">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+
+    <div class="rohru11">
+      <img src="o.jpeg" class="rohru70">
+      <div class="rohru6">
+        <h1 class="rohru7">Web Design</h1>
+        <p class="rohru8">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+
+    <div class="rohru12">
+      <img src="apple.jpeg" class="rohru70">
+      <div class="rohru6">
+        <h1 class="rohru7">Development</h1>
+        <p class="rohru8">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+
+    <div class="rohru13">
+      <img src="po.jpeg" class="rohru70">
+      <div class="rohru6">
+        <h1 class="rohru7">SEO Marketing</h1>
+        <p class="rohru8">
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit,
+          sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</div>
+</div>
+
+
+
+<div id="ajana">
+<div class="skills-section ">
+  <h2>MY SKILLS</h2>
+
+  <div class="skills-content ">
+   
+    <div class="skills-boxes  ">
+      <div class="box html o pn">
+        <span>HTML</span>
+        <img src="ui.jpeg" alt="">
+      </div>
+      <div class="box css o pn">
+        <span>CSS</span>
+        <img src="ui.jpeg" alt="">
+      </div>
+      <div class="box react o">
+        <span>React JS</span>
+        <img src="ui.jpeg" alt="">
+      </div>
+      <div class="box angular o" >
+        <span>Angular</span>
+        <img src="ui.jpeg" alt="">
+      </div>
+      <div class="box ios o">
+        <span>iOS App</span>
+        <img src="o.jpeg" alt="">
+      </div>
+      <div class="box app o">
+        <span>App Dev</span>
+        <img src="ui.jpeg" alt="">
+      </div>
+    </div>
+
+    
+    <div class="skills-image">
+      <img src="girl.jpeg" alt="">
+    </div>
+  </div>
+</div>
+</div>
+<div id="chlna">
+<div class="ch">
+<div class="pre"><h1>Intersted working with me?</h1>
+<button>contact now</button></div>
+<div class="projects">
+  <h2 class="title">LATEST PROJECTS</h2>
+
+
+  <div class="project-row">
+    <div class="project-img">
+      <img src="ux.jpeg" alt="">
+    </div>
+
+    <div class="project-content">
+      <span class="tag">WEB DESIGN</span>
+      <h3>Website Design for Marketing Agency Startup</h3>
+      <p>
+        I design and develop services for customers of all sizes,
+        specializing in creating stylish, modern websites.
+      </p>
+      <a href="#" class="btn">VIEW PROJECT</a>
+    </div>
+  </div>
+
+  <div class="project-row reverse">
+    <div class="project-img">
+      <img src="nft arts.jpeg" alt="">
+    </div>
+
+    <div class="project-content">
+      <span class="tag">WEB DESIGN</span>
+      <h3>Website Design for Marketing Agency Startup</h3>
+      <p>
+        I design and develop services for customers of all sizes,
+        specializing in creating stylish, modern websites.
+      </p>
+      <a href="#" class="btn">VIEW PROJECT</a>
+    </div>
+  </div>
+</div>
+<div class="projects">
+ 
+
+ 
+  <div class="project-row">
+    <div class="project-img">
+      <img src="ju.jpeg" alt="">
+    </div>
+
+    <div class="">
+      <span class="tag">WEB DESIGN</span>
+      <h3>Website Design for Marketing Agency Startup</h3>
+      <p>
+        I design and develop services for customers of all sizes,
+        specializing in creating stylish, modern websites.
+      </p>
+      <a href="#" class="btn">VIEW PROJECT</a>
+    </div>
+  </div>
+
+
+  <div class="project-row reverse">
+    <div class="project-img">
+      <img src="earn.jpeg" alt="">
+    </div>
+
+    <div class="project-content">
+      <span class="tag">WEB DESIGN</span>
+      <h3>Website Design for Marketing Agency Startup</h3>
+      <p>
+        I design and develop services for customers of all sizes,
+        specializing in creating stylish, modern websites.
+      </p>
+      <a href="#" class="btn">VIEW PROJECT</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+<div class="chandigarhsection">
+  <div class="chandigarhtitle kb"><h1>TESTIMONIAL</h1></div>
+
+  <div class="chandigarhrow">
+
+    <div class="chandigarhbox">
+      <div class="chandigarhimg">
+        <img src="na.jpeg">
+      </div>
+
+      <div class="chandigarhtext">
+        <div class="chandigarhpara">
+          Lorem Ipsum is simply dummy text of the printing and
+          typesetting industry. Lorem Ipsum has been the
+          industry's standard dummy text ever since the 1500s.
+        </div>
+
+        <div class="chandigarhname">Jennifer Lutheran</div>
+        <div class="chandigarhrole">CEO at pxdraft</div>
+      </div>
+    </div>
+
+    <div class="chandigarhbox">
+      <div class="chandigarhimg">
+        <img src="ji.jpeg">
+      </div>
+
+      <div class="chandigarhtext">
+        <div class="chandigarhpara">
+          Lorem Ipsum is simply dummy text of the printing and
+          typesetting industry. Lorem Ipsum has been the
+          industry's standard dummy text ever since the 1500s.
+        </div>
+
+        <div class="chandigarhname">Jennifer Lutheran</div>
+        <div class="chandigarhrole">CEO at pxdraft</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+<div class="upsc">  
+  <div class="contact-section">
+  <div class="contact-box">
+
+    <div class="contact-form">
+      <h2>Get in touch</h2>
+      <p>Our friendly team would love to hear from you.</p>
+
+      <div class="row">
+        <input type="text" placeholder="Your name">
+        <input type="email" placeholder="Your email">
+      </div>
+
+      <input type="text" placeholder="Subject">
+      <textarea placeholder="Your message"></textarea>
+
+      <button>SEND MESSAGE</button>
+    </div>
+
+    <div class="contact-info">
+      <div class="info-item">
+        <span><i class="fa-solid fa-envelope"></i></span>
+        <p>Himachal Pradesh, shimla (India)</p>
+      </div>
+
+      <div class="info-item">
+        <span><i class="fa-solid fa-phone"></i></span>
+        <p>thakurkunal@gmail.com</p>
+      </div>
+
+      <div class="info-item">
+        <span><i class="fa-solid fa-location-dot"></i></span>
+        <p>+91 - 9015051825</p>
+      </div>
+
+      <div class="image-box">
+        <img src="WhatsApp Image 2026-01-13 at 11.14.01 AM.jpeg">
+      </div>
+    </div>
+
+  
+
+</div>
+<body>
+
+  
+</body>
+</html>
+
+
+
